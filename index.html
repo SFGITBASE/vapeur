@@ -6,7 +6,7 @@
 <li><strong id="auto">Télécharge Vapeur.</strong> <a id="dl" href="Vapeur.exe" download>Télécharger</a>
 <p>Ouvre le fichier, choisis où l'installer, puis connecte-toi avec Google. Si Windows affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires », puis « Exécuter quand même » : le programme n'est pas signé par une entreprise.</p></li>
 <li><a class="btn" id="entrer">Entrer dans le groupe</a>
-<p>Reviens ici une fois connecté. La personne qui t'invite doit avoir Vapeur ouvert. Le lien marche pendant 7 jours.</p></li>
+<p>Reviens ici une fois connecté. La personne qui t'invite doit avoir Vapeur ouvert à ce moment-là. Le lien marche pendant 7 jours.</p></li>
 </ol>
 <p id="pc" hidden><strong>Vapeur marche seulement sur Windows.</strong> Ouvre ce lien sur ton PC.</p>
 </section>
@@ -29,14 +29,15 @@
 </main><footer><a href="confidentialite.html">Politique de confidentialité</a> · <a href="https://github.com/SFGITBASE/vapeur/issues">Nous joindre</a></footer></div><script>
 // Le code d'invitation suit le « # » : il reste dans ce navigateur, aucun site ne le reçoit.
 function invitation(){
-  const m=location.hash.match(/^#(VAPEUR-[\w-]+)$/),$=i=>document.getElementById(i);
+  const m=location.hash.match(/^#(VAPEUR-[\w-]+|(?:[0-9A-Za-z]{4}-?){3})$/),$=i=>document.getElementById(i);
   $("invite").hidden=!m;$("accueil").hidden=!!m;if(!m)return;
   $("entrer").href="vapeur://rejoindre/"+m[1];
   const pc=/Windows/.test(navigator.userAgent);$("pc").hidden=pc;
   // Une seule fois par onglet : revenir sur la page ne relance pas le téléchargement.
   if(pc&&!sessionStorage.vapeur){sessionStorage.vapeur=1;setTimeout(()=>$("dl").click(),400)}
   if(pc){$("auto").textContent="Le téléchargement commence.";$("dl").textContent="Le relancer"}
-  try{
+  // Les anciens liens portent le nom du groupe ; les courts, seulement un code.
+  if(m[1].startsWith("VAPEUR-"))try{
     const b=atob(m[1].slice(7).replace(/-/g,"+").replace(/_/g,"/")),n=JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)))).n;
     if(n)$("titre").textContent="Rejoins "+String(n).slice(0,40)+" sur Vapeur";
   }catch{}
