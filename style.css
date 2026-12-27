@@ -1,0 +1,17 @@
+@font-face{font-family:Unbounded;src:url(unbounded.woff2) format("woff2");font-weight:200 900}
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900}
+:root{color-scheme:dark;--bg:#0b1512;--line:#28463d;--ink:#fbf3e4;--soft:#a3b8ae;--brass:#ffb347}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,"Segoe UI",system-ui,sans-serif}
+.w{max-width:720px;margin:0 auto;padding:36px 22px 64px}
+header a{display:inline-flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:650 20px Unbounded,sans-serif}
+header img{width:44px;height:44px}
+h1,h2{font-family:Unbounded,sans-serif;line-height:1.25;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(27px,6vw,40px);font-weight:650;margin:52px 0 18px}
+h2{font-size:19px;font-weight:600;margin:42px 0 10px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:7px}
+.lead{font-size:20px;color:var(--soft)}
+a{color:var(--brass);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
