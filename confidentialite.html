@@ -3,7 +3,7 @@
 <p>En vigueur le 27 décembre 2026. <a href="#english" lang="en">English version</a></p>
 <p class="lead">Vapeur n'a pas de serveur qui garde tes données. Les personnes qui développent Vapeur ne reçoivent ni ton compte Google, ni tes fichiers.</p>
 <h2>Données Google utilisées</h2>
-<p>Si tu choisis de te connecter avec Google, Vapeur demande une seule autorisation, <code>drive.appdata</code>. Elle donne accès à un dossier caché de ton Drive, réservé à Vapeur, et à aucun autre fichier. Vapeur utilise :</p>
+<p>Vapeur demande de te connecter avec Google pour retrouver ton compte sur un autre ordinateur. Il demande une seule autorisation, <code>drive.appdata</code>. Elle donne accès à un dossier caché de ton Drive, réservé à Vapeur, et à aucun autre fichier. Vapeur utilise :</p>
 <ul>
 <li><strong>L'adresse courriel de ton compte Google</strong>, pour t'afficher quel compte est connecté.</li>
 <li><strong>Le fichier <code>compte-vapeur.json</code></strong>, que Vapeur crée et met à jour dans ce dossier pour sauvegarder et restaurer ton compte. Il contient ta clé d'identité Vapeur, ton pseudo, les informations de ton groupe, tes publications et avis, les identifiants techniques de tes amis et de ton ordinateur, et ton temps de jeu.</li>
@@ -14,10 +14,12 @@
 <p>Les données reçues de Google ne sont ni vendues, ni utilisées pour de la publicité, ni utilisées pour entraîner des modèles d'intelligence artificielle. Personne d'autre que toi ne les reçoit.</p>
 <p>L'utilisation par Vapeur des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">politique de Google sur les données des utilisateurs</a>, y compris ses exigences d'utilisation limitée.</p>
 <h2>Ce que voient les membres de ton groupe</h2>
-<p>Même sans Google, les membres de ton groupe voient ton pseudo, tes publications et tes avis. Comme les ordinateurs se parlent directement, ils peuvent aussi voir ton adresse IP. Des relais publics exploités par n0 aident à établir les connexions : ils voient les adresses IP, mais pas le contenu, qui est chiffré.</p>
+<p>Les membres de ton groupe voient ton pseudo, tes publications et tes avis, quand tu es en ligne, à quoi tu joues et les jeux que tu as installés. Comme les ordinateurs se parlent directement, ils peuvent aussi voir ton adresse IP. Des relais publics exploités par n0 aident à établir les connexions : ils voient les adresses IP, mais pas le contenu, qui est chiffré.</p>
+<h2>Liens d'invitation</h2>
+<p>Un lien d'invitation contient le nom de ton groupe, le code pour y entrer et les identifiants techniques de quelques membres. Il se trouve après le « # » de l'adresse, que ton navigateur n'envoie pas au site. Toute personne qui a le lien peut entrer dans le groupe pendant 7 jours. Cette page et le téléchargement de Vapeur sont hébergés par GitHub, qui voit ton adresse IP comme tout site web (<a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">confidentialité de GitHub</a>).</p>
 <h2>Supprimer tes données</h2>
 <ul>
-<li><strong>Déconnecter :</strong> dans Vapeur, ouvre Réglages, puis « Déconnecter Google ». L'adresse et le jeton sont retirés de ton ordinateur. La sauvegarde reste dans ton Drive.</li>
+<li><strong>Déconnecter :</strong> dans Vapeur, ouvre Réglages, puis « Se déconnecter de Google ». L'adresse et le jeton sont retirés de ton ordinateur. La sauvegarde reste dans ton Drive.</li>
 <li><strong>Effacer la sauvegarde :</strong> dans les paramètres de Google Drive, ouvre « Gérer les applications », trouve Vapeur et supprime ses données d'application masquées.</li>
 <li><strong>Retirer l'accès :</strong> dans ton compte Google, ouvre les <a href="https://myaccount.google.com/connections">applications connectées</a> et retire Vapeur.</li>
 </ul>
@@ -25,7 +27,8 @@
 <p>Tout changement sera publié sur cette page, avec une nouvelle date. Pour une question, <a href="https://github.com/SFGITBASE/vapeur/issues">écris-nous sur GitHub</a>. Les messages y sont publics : n'y mets rien de privé.</p>
 <section id="english" lang="en"><h2>English version</h2>
 <p>Vapeur is a Windows app for sharing your own games and software with friends. It has no server that stores your data, and its developers receive neither your Google account data nor your files.</p>
-<p>Signing in with Google is optional. Vapeur requests only the <code>drive.appdata</code> permission, which covers a hidden Drive folder reserved for Vapeur and none of your other files. It uses your Google email address to show you which account is connected. It also creates, reads and updates one file, <code>compte-vapeur.json</code>, to back up and restore your Vapeur account: identity key, nickname, group information, your posts and reviews, technical identifiers of your friends and computer, and play time.</p>
+<p>Vapeur asks you to sign in with Google so you can recover your account on another computer. It requests only the <code>drive.appdata</code> permission, which covers a hidden Drive folder reserved for Vapeur and none of your other files. It uses your Google email address to show you which account is connected. It also creates, reads and updates one file, <code>compte-vapeur.json</code>, to back up and restore your Vapeur account: identity key, nickname, group information, your posts and reviews, technical identifiers of your friends and computer, and play time.</p>
+<p>Members of your group see your nickname, posts, reviews, online status, what you are playing and what you have installed. They may also see your IP address. An invitation link carries its code after the “#”, which your browser does not send to the website. This site and the Vapeur download are hosted by GitHub.</p>
 <p>The backup stays in your Google Drive. Your email address and sign-in token stay on your computer. Data received from Google is not sold, shared, used for advertising or used to train AI models.</p>
 <p>Vapeur's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <p>To delete your data, disconnect Google in Vapeur's settings, delete Vapeur's hidden app data under “Manage apps” in Google Drive settings, and remove Vapeur from your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p></section>

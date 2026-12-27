@@ -15,3 +15,7 @@ a{color:var(--brass);text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 code{font-family:Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
 footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+
+[hidden]{display:none!important}
+.btn{display:inline-block;background:linear-gradient(90deg,#ff7a45,#ffb347);color:#1c0f05;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:12px;margin:6px 0}
+ol{padding-left:1.4em}ol li{margin:22px 0}ol li p{margin:6px 0 0}
