@@ -1,35 +1,42 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><title>VAPEUR : partager ses jeux entre amis</title><meta name="description" content="VAPEUR est une application Windows pour partager ses propres jeux et logiciels entre amis."><meta property="og:title" content="VAPEUR"><meta property="og:description" content="Partage tes jeux et tes logiciels entre amis."></head><body><div class="w"><header><a href="./"><img src="logo.svg" alt="">VAPEUR</a></header><main>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><title>VAPEUR : partager ses jeux entre amis</title><meta name="description" content="VAPEUR est une application Windows pour partager ses propres jeux et logiciels entre amis."><meta property="og:title" content="VAPEUR"><meta property="og:description" content="Partage tes jeux et tes logiciels entre amis."><style>html[lang=fr] [lang=en],html[lang=en] [lang=fr]{display:none}</style><script>
+// Français ou anglais, selon le navigateur ; le lien du bas change.
+{let l;try{l=localStorage.langue}catch{}document.documentElement.lang=l||(/^fr/i.test(navigator.language)?"fr":"en")}
+</script></head><body><div class="w"><header><a href="./"><img src="logo.svg" alt="">VAPEUR</a></header><main>
 <section id="invite" hidden>
-<h1 id="titre">Un ami t'invite dans VAPEUR</h1>
-<p class="lead">VAPEUR sert à partager vos propres jeux et logiciels, directement d'un ordinateur à l'autre.</p>
+<h1 id="titre"><span lang="fr">Un ami t'invite dans VAPEUR</span><span lang="en">A friend invited you to VAPEUR</span></h1>
+<p class="lead"><span lang="fr">VAPEUR sert à partager vos propres jeux et logiciels, directement d'un ordinateur à l'autre.</span><span lang="en">VAPEUR lets you share your own games and apps, straight from one computer to another.</span></p>
 <ol>
-<li><strong id="auto">Télécharge VAPEUR.</strong> <a id="dl" href="VAPEUR.msi" download="VAPEUR.msi">Télécharger</a>
-<p>Tu as déjà VAPEUR ? Ferme-le d'abord : clic droit sur son icône près de l'horloge, puis « Quitter ». Ouvre le fichier, garde le dossier proposé ou choisis-en un autre, puis connecte-toi avec Google. Windows peut avertir que l'éditeur est inconnu, parce que VAPEUR n'a pas de signature d'entreprise. Si tu fais confiance à la personne qui t'invite, clique sur « Informations complémentaires », puis « Exécuter quand même ». Si ton antivirus bloque ou supprime le fichier, arrête-toi là, laisse-le actif et préviens-la.</p></li>
-<li><a class="btn" id="entrer">Rejoindre</a>
-<p>Reviens ici une fois connecté. La personne qui t'invite doit avoir VAPEUR ouvert à ce moment-là. Le lien marche pendant 7 jours.</p></li>
+<li><strong id="auto"><span lang="fr">Télécharge VAPEUR.</span><span lang="en">Download VAPEUR.</span></strong> <a id="dl" href="VAPEUR.msi" download="VAPEUR.msi"><span lang="fr">Télécharger</span><span lang="en">Download</span></a>
+<p><span lang="fr">Tu as déjà VAPEUR ? Ferme-le d'abord : clic droit sur son icône près de l'horloge, puis « Quitter ». Ouvre le fichier, garde le dossier proposé ou choisis-en un autre, puis connecte-toi avec Google. Windows peut avertir que l'éditeur est inconnu, parce que VAPEUR n'a pas de signature d'entreprise. Si tu fais confiance à la personne qui t'invite, clique sur « Informations complémentaires », puis « Exécuter quand même ». Si ton antivirus bloque ou supprime le fichier, arrête-toi là, laisse-le actif et préviens-la.</span><span lang="en">Already have VAPEUR? Close it first: right-click its icon near the clock, then “Quit” (or “Quitter”). Open the file, keep the suggested folder or choose another, then sign in with Google. Windows may warn that the publisher is unknown, because VAPEUR has no company signature. If you trust the person who invited you, click “More info”, then “Run anyway”. If your antivirus blocks or deletes the file, stop there, leave it on and let them know.</span></p></li>
+<li><a class="btn" id="entrer"><span lang="fr">Rejoindre</span><span lang="en">Join</span></a>
+<p><span lang="fr">Reviens ici une fois connecté. La personne qui t'invite doit avoir VAPEUR ouvert à ce moment-là. Le lien marche pendant 7 jours.</span><span lang="en">Come back here once you're signed in. The person who invited you needs to have VAPEUR open at that moment. The link works for 7 days.</span></p></li>
 </ol>
-<p id="pc" hidden><strong>VAPEUR marche seulement sur Windows.</strong> Ouvre ce lien sur ton PC.</p>
+<p id="pc" hidden><span lang="fr"><strong>VAPEUR marche seulement sur Windows.</strong> Ouvre ce lien sur ton PC.</span><span lang="en"><strong>VAPEUR only works on Windows.</strong> Open this link on your PC.</span></p>
 </section>
 <div id="accueil">
-<h1>Partage tes créations avec tes amis</h1>
-<p class="lead">VAPEUR est une application Windows gratuite pour un petit cercle d'amis. Chacun y publie les jeux et les logiciels qu'il a faits, et les autres les installent.</p>
-<h2>Ce que fait VAPEUR</h2>
+<h1><span lang="fr">Partage tes créations avec tes amis</span><span lang="en">Share what you make with your friends</span></h1>
+<p class="lead"><span lang="fr">VAPEUR est une application Windows gratuite pour un petit cercle d'amis. Chacun y publie les jeux et les logiciels qu'il a faits, et les autres les installent.</span><span lang="en">VAPEUR is a free Windows app for a small circle of friends. Everyone publishes the games and apps they made, and the others install them.</span></p>
+<h2><span lang="fr">Ce que fait VAPEUR</span><span lang="en">What VAPEUR does</span></h2>
 <ul>
-<li>Publier un jeu, un logiciel ou ta propre version du jeu d'un ami, puis ses mises à jour.</li>
-<li>Télécharger directement depuis l'ordinateur d'un ami. Les échanges sont chiffrés de bout en bout.</li>
-<li>Réserver l'accès aux personnes invitées.</li>
+<li><span lang="fr">Publier un jeu, un logiciel ou ta propre version du jeu d'un ami, puis ses mises à jour.</span><span lang="en">Publish a game, an app or your own version of a friend's game, then its updates.</span></li>
+<li><span lang="fr">Télécharger directement depuis l'ordinateur d'un ami. Les échanges sont chiffrés de bout en bout.</span><span lang="en">Download straight from a friend's computer. Transfers are end-to-end encrypted.</span></li>
+<li><span lang="fr">Réserver l'accès aux personnes invitées.</span><span lang="en">Keep access to the people you invite.</span></li>
 </ul>
-<h2>Pourquoi se connecter avec Google</h2>
-<p>C'est ta façon d'entrer dans VAPEUR. Elle sert à retrouver ton compte sur un autre ordinateur ou après un formatage.</p>
-<p>VAPEUR demande seulement l'accès à un espace de ton Google Drive qui lui est réservé. Il ne peut pas voir tes autres fichiers. Les détails sont dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
-<h2>Obtenir VAPEUR</h2>
-<p><a class="btn" href="VAPEUR.msi" download="VAPEUR.msi">Télécharger pour Windows</a></p>
-<p>Si VAPEUR est déjà sur ton PC, ferme-le d'abord : clic droit sur son icône près de l'horloge, puis « Quitter ».</p>
-<p>Windows peut avertir que l'éditeur est inconnu, parce que VAPEUR n'a pas de signature d'entreprise. Si ton antivirus bloque ou supprime le fichier, arrête-toi là et laisse-le actif.</p>
-<p>Pour voir les jeux de tes amis, demande un lien d'invitation à l'un d'eux. Sinon, commence seul et invite-les.</p>
+<h2><span lang="fr">Pourquoi se connecter avec Google</span><span lang="en">Why sign in with Google</span></h2>
+<p><span lang="fr">C'est ta façon d'entrer dans VAPEUR. Elle sert à retrouver ton compte sur un autre ordinateur ou après un formatage.</span><span lang="en">It's how you get into VAPEUR. It lets you recover your account on another computer or after reinstalling Windows.</span></p>
+<p><span lang="fr">VAPEUR demande seulement l'accès à un espace de ton Google Drive qui lui est réservé. Il ne peut pas voir tes autres fichiers. Les détails sont dans la <a href="confidentialite.html">politique de confidentialité</a>.</span><span lang="en">VAPEUR only asks for access to a space in your Google Drive reserved for it. It can't see your other files. Details are in the <a href="confidentialite.html#english">privacy policy</a>.</span></p>
+<h2><span lang="fr">Obtenir VAPEUR</span><span lang="en">Get VAPEUR</span></h2>
+<p><a class="btn" href="VAPEUR.msi" download="VAPEUR.msi"><span lang="fr">Télécharger pour Windows</span><span lang="en">Download for Windows</span></a></p>
+<p><span lang="fr">Si VAPEUR est déjà sur ton PC, ferme-le d'abord : clic droit sur son icône près de l'horloge, puis « Quitter ».</span><span lang="en">If VAPEUR is already on your PC, close it first: right-click its icon near the clock, then “Quit” (or “Quitter”).</span></p>
+<p><span lang="fr">Windows peut avertir que l'éditeur est inconnu, parce que VAPEUR n'a pas de signature d'entreprise. Si ton antivirus bloque ou supprime le fichier, arrête-toi là et laisse-le actif.</span><span lang="en">Windows may warn that the publisher is unknown, because VAPEUR has no company signature. If your antivirus blocks or deletes the file, stop there and leave it on.</span></p>
+<p><span lang="fr">Pour voir les jeux de tes amis, demande un lien d'invitation à l'un d'eux. Sinon, commence seul et invite-les.</span><span lang="en">To see your friends' games, ask one of them for an invitation link. Or start on your own and invite them.</span></p>
 </div>
-</main><footer><a href="confidentialite.html">Politique de confidentialité</a> · <a href="https://github.com/SFGITBASE/vapeur/issues">Nous joindre</a></footer></div><script>
+</main><footer><a href="confidentialite.html" lang="fr">Politique de confidentialité</a><a href="confidentialite.html#english" lang="en">Privacy policy</a> · <a href="https://github.com/SFGITBASE/vapeur/issues"><span lang="fr">Nous joindre</span><span lang="en">Contact us</span></a> · <a href="#" id="autre"></a></footer></div><script>
 // Le code d'invitation suit le « # » : il reste dans ce navigateur, aucun site ne le reçoit.
+const dire=(e,fr,en)=>{e.children[0].textContent=fr;e.children[1].textContent=en};
+function langue(l){document.documentElement.lang=l;const a=document.getElementById("autre");a.textContent=l==="fr"?"English":"Français";document.title=l==="fr"?"VAPEUR : partager ses jeux entre amis":"VAPEUR: share your games with friends"}
+document.getElementById("autre").onclick=e=>{e.preventDefault();const l=document.documentElement.lang==="fr"?"en":"fr";langue(l);try{localStorage.langue=l}catch{}};
+langue(document.documentElement.lang);
 function invitation(){
   const m=location.hash.match(/^#(VAPEUR-[\w-]+|(?:[0-9A-Za-z]{4}-?){3})$/),$=i=>document.getElementById(i);
   $("invite").hidden=!m;$("accueil").hidden=!!m;if(!m)return;
@@ -37,11 +44,11 @@ function invitation(){
   const pc=/Windows/.test(navigator.userAgent);$("pc").hidden=pc;
   // Une seule fois par onglet : revenir sur la page ne relance pas le téléchargement.
   if(pc&&!sessionStorage.vapeur){sessionStorage.vapeur=1;setTimeout(()=>$("dl").click(),400)}
-  if(pc){$("auto").textContent="Le téléchargement commence.";$("dl").textContent="Le relancer"}
+  if(pc){dire($("auto"),"Le téléchargement commence.","Your download is starting.");dire($("dl"),"Le relancer","Start it again")}
   // Les anciens liens portent le nom du groupe ; les courts, seulement un code.
   if(m[1].startsWith("VAPEUR-"))try{
     const b=atob(m[1].slice(7).replace(/-/g,"+").replace(/_/g,"/")),n=JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0)))).n;
-    if(n)$("titre").textContent="Rejoins "+String(n).slice(0,40)+" sur VAPEUR";
+    if(n){const g=String(n).slice(0,40);dire($("titre"),"Rejoins "+g+" sur VAPEUR","Join "+g+" on VAPEUR")};
   }catch{}
 }
 addEventListener("hashchange",invitation);invitation();
